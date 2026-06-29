@@ -3,9 +3,9 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.printf("Nhấp số hàng của mảng:");
+        System.out.println("Nhập số hàng của mảng:");
         int rowsArr = sc.nextInt();
-        System.out.printf("Nhấp cột hàng của mảng:");
+        System.out.println("Nhập cột hàng của mảng:");
         int colsArr = sc.nextInt();
         int[][] arr = new int[rowsArr][colsArr];
         int sumEven = 0;
@@ -24,7 +24,7 @@ public class Main {
         }
 
         System.out.println("Tổng các số chẵn: " + sumEven);
-        System.out.println("Tổng các số lẻn: " + sumOdd);
+        System.out.println("Tổng các số lẻ: " + sumOdd);
 
         sc.close();
     }

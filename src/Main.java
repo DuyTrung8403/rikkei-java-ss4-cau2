@@ -25,5 +25,7 @@ public class Main {
 
         System.out.println("Tổng các số chẵn: " + sumEven);
         System.out.println("Tổng các số lẻn: " + sumOdd);
+
+        sc.close();
     }
 }
